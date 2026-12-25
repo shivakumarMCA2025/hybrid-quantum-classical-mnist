@@ -1,15 +1,35 @@
+
 # Python virtual environment
 .venv/
+venv/
+env/
 
-# Python cache files
+# Python cache
 __pycache__/
+*.py[cod]
+*.pyo
+
+# Testing
 .pytest_cache/
+.coverage
+htmlcov/
 
-# Dataset files
-data/
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
 
-# Training outputs and plots
-outputs/
+# IDE settings
+.vscode/
+.idea/
 
-# Model checkpoints
-*.pt
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
