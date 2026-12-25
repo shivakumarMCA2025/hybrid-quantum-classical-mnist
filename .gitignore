@@ -1,0 +1,15 @@
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+.pytest_cache/
+
+# Dataset files
+data/
+
+# Training outputs and plots
+outputs/
+
+# Model checkpoints
+*.pt

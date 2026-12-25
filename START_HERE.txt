@@ -1,0 +1,17 @@
+START HERE (Windows)
+1. Install Python 3.11 (64-bit), Git and VS Code.
+2. Extract this folder and open it in VS Code.
+3. Open Terminal > New Terminal.
+4. Run:
+   py -3.11 -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   python -m pip install --upgrade pip
+   pip install -r requirements.txt
+5. First quick run:
+   python main.py --mode binary --epochs 1 --train-limit 80 --test-limit 40
+6. Full binary run:
+   python main.py --mode binary --epochs 3
+7. Upload to GitHub using the commands in README.md.
+
+Note: This assistant generated the project files but did not install or execute
+them on your laptop. Run the tests locally and share any full error output for help.
